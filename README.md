@@ -40,6 +40,7 @@
 * [austin-python](https://github.com/P403n1x87/austin-python): Line-level very low overhead time & memory profiler with web & terminal UI
 * [py-perf](https://github.com/kakkoyun/py-perf) A low-overhead, sampling CPU profiler for Python implemented using eBPF.
 * [oracletrace](https://github.com/KaykCaputo/oracletrace): “Lightweight Python execution tracer that detects performance regressions by comparing execution traces across runs
+* [pairbench](https://github.com/eugo-inc/pairbench): Benchmarks and profiles two Python environments, container images or commands: says whether a performance difference is real or noise (paired, alternating rounds), then profiles both sides with perf counters, sampled stacks and flame graphs to show where they differ
 
 ## Ruby specific
 * [rbspy](https://github.com/rbspy/rbspy): Sampling CPU profiler for Ruby
